@@ -4,9 +4,9 @@
 import PackageDescription
 import Foundation
 
-let version = "2.17.0-beta.1"
-let checksum = "e0275e121474443056d39bcc2a8a7a70688bc5e6f7fcec731733d263e6f81d32"
-let commonVersion: Version = "24.17.0-beta.1"
+let version = "2.35.5"
+let checksum = "28b9d1bb6280e5169b80af43a4ce318d07cccdb2069f61d8d80c1da7c5ead6d3"
+let commonVersion: Version = "24.35.5"
 let releaseType = "releases"
 
 let package = Package(
