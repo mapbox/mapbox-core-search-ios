@@ -4,10 +4,10 @@
 import PackageDescription
 import Foundation
 
-let version = "2.17.0-beta.1"
-let checksum = "e0275e121474443056d39bcc2a8a7a70688bc5e6f7fcec731733d263e6f81d32"
-let commonVersion: Version = "24.17.0-beta.1"
-let releaseType = "releases"
+let version = "2.37.1-SNAPSHOT-12-17--13-33.git-fae3b1d"
+let checksum = "aedeb29394bf7e295d41556011279f65169ccda20984a30b356b1ddc41dab03f"
+let commonVersion: Version = "24.37.1-SNAPSHOT-12-17--13-33.git-fae3b1d"
+let releaseType = "snapshots"
 
 let package = Package(
     name: "MapboxCoreSearch",
